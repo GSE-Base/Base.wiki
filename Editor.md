@@ -129,3 +129,174 @@ There will be values like how long will it take to fade in/out. The max volume t
 and also start position which is where to play the audio, at the middle of the audio or at the start?
 <br> Also there will be `Sound Id` which is important if you want to forcefully stop the audio later using that id
 or change the volume.
+
+# Actions
+## Animations
+### Play Animation
+This will play a pre-defined animations, currently doesn't support creating custom animation *yet* but soon will be.
+<br>![img](editor/actions/animations/img.png)<br>
+- Target Track: Choose element on that track to play animation.
+- Animation Name: The name for the animation xD.
+- Loop: Should this animation loop.
+
+### Stop Animation
+This will forcefully stop an animation even if it's looping, do note that this won't affect `Play Sprite Animation`
+- Target Track: Choose element on that track to stop animation.
+- Animation Name: What animation to stop.
+
+## Play Sprite Animation
+This will play an animation pre-defined by the [skeleton/spine](#sprite) you imported from before.
+You can also stack multiple animations on top of each other using *layer*.
+- Target Track: Choose element on that track to play animation.
+- Layer: The layer to play the animation on
+  - For example, most sprite in Blue Archive have an animation called `Idle_01` that make their Halo float and them hovering
+  which you can put on layer 0, and then you can put another animation that makes for example their face smile in track 1.
+  So that they can keep both animation instead of them cancelling each other out.
+- Animation Name: The name for the animation xD.
+- Mix Time (seconds): How long it take to lerp from the last animation.
+- Loop: Should this animation loop, ideally yes.
+
+## Dialogues
+Dialogue related stuff, running actions like `Start/Add Dialogue` and also `Show Options` will stop the time running until it finishes playing
+and the user choose a dialogue/click on it.
+
+### Dialogue Index (IMPORTANT)
+This is not an action but put here so you can understand what this is.
+<br>
+This will determine if the dialogue should play or not, this is used so different dialogues could show depending on for example which option you choose!
+<br>For example if you're currently on dialogue index 1 and this dialogue index is 0 then the dialogue won't play since the index doesn't match.
+
+### Start Dialogue
+This will start playing a dialogue or multiples dialogue, which each dialogue is basically like [Text](#text) object,
+but it also has a `Play Speed` values determining how fast the dialogue should play.
+<br>![img](editor/actions/dialogues/img.png)<br>
+Now onto other parts we got.
+- Dialogue index: refer to [this section](#dialogue-index-important).
+- Name: What name should this show.
+- Association: What association should this show.
+- Background: Should the gradient background render or not?
+<br>![img](editor/actions/dialogues/img_1.png)<br>
+Note that the dialogue won't close unless you run [Close Dialogue](#close-dialogue).
+
+### Add Dialogue
+This is similar to start dialogue, but instead of starting a new one, it adds a dialogue onto an already playing
+dialogue that got played using `Start Dialogue`, this can be used so that you can add another dialogue line
+after the last one with a delay and not right after another like in L2D cutscene.
+
+### Redirect Dialogue
+Change [dialogue index](#dialogue-index-important) to a value you choose.
+
+### Close Dialogue
+Close any currently open dialogue.
+
+### Show Options
+This will show options so the user can choose. You can add like however you want.
+<br>![img](editor/actions/dialogues/img_2.png)<br>
+<br>![img](editor/actions/dialogues/img_3.png)<br>
+You can also *redirect* the [dialogue index](#dialogue-index-important) depending on the options the player choose so that
+different dialogue can be shown depending on the option like mentioned in [Start Dialogue](#start-dialogue).
+
+### Close Options
+Close any currently opening options, currently useless since it won't run until an option is chosen anyway.
+
+## Objects
+Some actions related to objects.
+### Move Object
+This move an object on the `Target Track` to a position you choose.
+  <br>![img](editor/actions/objects/img.png)<br>
+- Target Track: Choose object on that track to move.
+- Duration: How long should this take to move the object to the target position.
+- X/Y: The position to move to.
+- Easing Mode: How the lerping should look, you just gotta play around with this to find out.
+
+### Offset Object
+Similar to [Move Object](#move-object) but always offset the object by specify value regardless of where the
+position is, for example if the object is at (5, 5) and the offset is (5, 5), then it will render at (10, 10)
+
+### Scale Object
+This scale an object on the `Target Track` to a scaling you choose with customizable easing mode.
+<br>![img](editor/actions/objects/img_1.png)<br>
+
+### Pivot Object
+The point where the object should rotate around if it's rotating, you can search google `Pivot Point Rotation` to see what this is.
+- Note this is useless for `Sprite` object, it will always rotate around the center, will be fixed in the feature.
+<br>![img](editor/actions/objects/img_2.png)<br>
+
+### Rotate Object
+This basically rotate an object around pre-defined pivot point, nothing to say here.
+<br>![img](editor/actions/objects/img_3.png)<br>
+- Target Track: Choose object on that track to rotate.
+- Duration: How long should this take to rotate the object to the target rotation.
+- X/Y/Z: The rotation to rotate to.
+- Easing Mode: How the lerping should look, you just gotta play around with this to find out.
+
+### Apply Effect
+Applied an effect onto an object onto the target track.
+
+#### Hologram
+This will apply a hologram effect on top of an object
+- Axis: X/Y determine the hologram effect strip render on the X axis or Y axis.
+<br>![img](editor/actions/objects/effects/img.png)<br>
+<br>![img](editor/actions/objects/effects/img_1.png)<br>
+
+#### Rainbow
+This will apply a rainbow effect on top of object
+- Axis: X/Y determine the rainbow effect direction render on the X axis or Y axis.
+- Distance: For eg: with a distance of 7.5F the color will be the same with x pos of 0 and 7500.
+  The higher the distance the slower and smoother the color will change.
+<br>![img](editor/actions/objects/effects/img_2.png)<br>
+
+#### Blur
+This will apply a blur effect on top of object
+- Radius: The strength of the blur effect
+  <br>![img](editor/actions/objects/effects/img_3.png)<br>
+
+#### Outline
+Render the object as outline instead of normally
+- Radius: How big is the outline
+<br>![img](editor/actions/objects/effects/img_4.png)<br>
+
+### Remove Effect
+Remove an effect that is being applied onto an object
+- Target Track: Choose object on that track to remove an effect from.
+- Effect Type: What type of effect to remove.
+
+### Overlay Color
+This will apply a color on top of an element, can be used for fading and allat.
+- Target Track: Choose object on that track to apply overlay color.
+- Fade Duration: How long it should take to fade to that color.
+- Color: It's the color lol.
+<br>![img](editor/actions/objects/img_4.png)<br>
+<br>![img](editor/actions/objects/img_5.png)<br>
+
+### Set Color
+Very similar to `Overlay Color` but actually change the color of the object itself instead of just apply color overlay.
+This could be used to make the object transparent and all that using the `Alpha` value.
+<br>![img](editor/actions/objects/img_6.png)<br>
+
+## Background
+### Set Background
+This set the background to a... background, with a fade duration if you want to xD.
+
+### Clear Background
+This clear any current background and can make it fade if you want to lol.
+
+## Sounds
+### Sound Volume
+This change the sound volume
+<br>![img](editor/actions/img.png)<br>
+
+## Others
+### Screen Color
+This will render a color onto the entire screen on the render layer you choose, will always render behind objects on the same render layer.
+<br>![img](editor/actions/others/img.png)<br>
+This can be used for cool flashing scenes.
+<br>![img](editor/actions/others/color.gif)<br>
+
+### Lock Click
+Ignore this for now.
+
+### Show Buttons
+This show/hide the `Auto` and `Menu` buttons that you see in scenario.
+<br>![img](editor/actions/others/img_1.png)
+
