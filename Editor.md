@@ -144,7 +144,7 @@ This will forcefully stop an animation even if it's looping, do note that this w
 - Target Track: Choose element on that track to stop animation.
 - Animation Name: What animation to stop.
 
-## Play Sprite Animation
+### Play Sprite Animation
 This will play an animation pre-defined by the [skeleton/spine](#sprite) you imported from before.
 You can also stack multiple animations on top of each other using *layer*.
 - Target Track: Choose element on that track to play animation.
