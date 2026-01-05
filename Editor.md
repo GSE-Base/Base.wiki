@@ -64,6 +64,12 @@ This is where you can actually edit the values, like size or what image or the v
 Like for example here you see some values meant for the `Preview` object, including position, title/subtitle and image (extra: render layer)
 <br> Not much to say here, we will go more into depth in another section!
 
+# Saving
+<br>![img](editor/save/img.png)<br>
+There is two type of save mode to choose;
+- Json: This will save the scenario as a json file that you can somewhat read and easily edit values, but can be a bit large in size.
+- Binary: Unreadable, basically just a bunch of 1 and 0 xD, however is lighter in size.
+
 # Objects
 Let's first go in depth of how the objects works!
 <br>![img](editor/objects/img_7.png)
