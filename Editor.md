@@ -1,4 +1,5 @@
-This is the main page for showing you how to use the built-in "video editor" in Base! ヾ(≧▽≦\*)o
+This is the main page for showing you how to use the built-in "video editor" in Base! ヾ(≧▽≦\*)/
+<br> Well alternatively you can watch the [video](https://www.youtube.com/watch?v=eyiE2MwoJxM) showing me using the editor.
 # Getting started
 The editor will be accessible through clicking the edit option when viewing scenario list!
 ![preview](editor/getting-started/img.png)
