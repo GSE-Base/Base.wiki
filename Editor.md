@@ -99,7 +99,7 @@ a few missing that will be work on later, but you can play around with what curr
 
 ## Sprite
 This is a format that the game use to render characters (and animate them, it's not PNG xD), the only way to get
-them is through extracting the game files, which I won't provide here (not yet) so you basically have to export it yourself.
+them is through extracting the game files, I have another repo that host them [here](https://github.com/oryxel1/Blue-Archive-Assets) if you don't want to download them yourself.
 - Note: this will only support the spine version that whatever the game supports, which is normally the latest
 stable version of spine. You can also download the skeleton viewer app to view the sprites and animation beforehand: https://en.esotericsoftware.com/spine-skeleton-viewer
 
