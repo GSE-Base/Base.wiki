@@ -178,11 +178,15 @@ This will start playing a dialogue or multiples dialogue, which each dialogue is
 but it also has a `Play Speed` values determining how fast the dialogue should play.
 <br>![img](editor/actions/dialogues/img.png)<br>
 Now onto other parts we got.
+- Font Type: What kind of font should we use for the **Name** and **Association** part.
 - Dialogue index: refer to [this section](#dialogue-index-important).
 - Name: What name should this show.
 - Association: What association should this show.
 - Background: Should the gradient background render or not?
+<br>![img](editor/actions/dialogues/img_4.png)<br>
 <br>![img](editor/actions/dialogues/img_1.png)<br>
+<br>![img](editor/actions/dialogues/img_5.png)<br>
+<br>![img](editor/actions/dialogues/img_6.png)<br>
 Note that the dialogue won't close unless you run [Close Dialogue](#close-dialogue).
 
 ### Add Dialogue
