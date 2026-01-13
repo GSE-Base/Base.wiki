@@ -184,9 +184,9 @@ Now onto other parts we got.
 - Association: What association should this show.
 - Background: Should the gradient background render or not?
 <br>![img](editor/actions/dialogues/img_4.png)<br>
-<br>![img](editor/actions/dialogues/img_1.png)<br>
-<br>![img](editor/actions/dialogues/img_5.png)<br>
-<br>![img](editor/actions/dialogues/img_6.png)<br>
+<br>![img](editor/actions/dialogues/img_1_new.png)<br>
+<br>![img](editor/actions/dialogues/img_5_new.png)<br>
+<br>![img](editor/actions/dialogues/img_6_new.png)<br>
 Note that the dialogue won't close unless you run [Close Dialogue](#close-dialogue).
 
 ### Add Dialogue
