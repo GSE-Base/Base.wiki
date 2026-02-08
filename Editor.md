@@ -194,6 +194,8 @@ This is similar to start dialogue, but instead of starting a new one, it adds a 
 dialogue that got played using `Start Dialogue`, this can be used so that you can add another dialogue line
 after the last one with a delay and not right after another like in L2D cutscene.
 
+- New line: Should this dialogue start as a new line or add to currently existing one.
+
 ### Redirect Dialogue
 Change [dialogue index](#dialogue-index-important) to a value you choose.
 
