@@ -301,7 +301,7 @@ This change the sound volume
 
 ## Others
 ### Screen Color
-This will render a color onto the entire screen on the render layer you choose, will always render behind objects on the same render layer.
+This will render a color onto the entire screen on the render layer you choose, will always render above objects on the same render layer.
 <br>![img](editor/actions/others/img.png)<br>
 This can be used for cool flashing scenes.
 <br>![img](editor/actions/others/color.gif)<br>
